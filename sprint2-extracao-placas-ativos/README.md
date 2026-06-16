@@ -1,5 +1,19 @@
-# Sprint 2 — Extração de Dados de Placas de Ativos Industriais
+# Sprint 2 – Extração Inteligente de Dados de Placas Industriais
 
+## Grupo Mythos
+
+### Integrantes
+
+- Nicolas Lemos Ribeiro — RM 553273
+- Ricardo de Paiva Melo — RM 565522
+- Luís Fernando de Oliveira Salgado — RM 561401
+- Pedro Leal Murad — RM 565460
+- Murilo Benhossi — RM 562358
+- Jonas Alaf — RM 566479
+
+## Repositório Oficial
+
+https://github.com/pedrolmu/mythos-sprint2-extracao-ativos-industriais
 Aplicação Python profissional para extração estruturada de informações técnicas em placas de ativos industriais, evoluindo o pipeline exploratório da Sprint 1 (notebook Colab) para um sistema modular com banco de dados SQLite.
 
 ## Equipe
@@ -150,3 +164,29 @@ python main.py --listar-tipos --tags-de Motor
 ## Licença
 
 Projeto acadêmico — FIAP.
+## Resultados Obtidos
+
+Foram processados ativos dos tipos:
+
+- Motor
+- Bomba
+- Válvula
+
+A aplicação realizou:
+
+- Pré-processamento OpenCV
+- OCR com EasyOCR
+- Extração por TAGs
+- TAGs customizadas
+- Persistência SQLite
+- Consulta estruturada dos registros
+
+## Evolução da Sprint 1
+
+A Sprint 1 concentrou-se na validação do OCR e da extração preliminar.
+
+A Sprint 2 evoluiu para uma arquitetura modular contendo banco de dados, dicionário de TAGs, cadastro de TAGs customizadas e pipeline completo de processamento.
+
+Repositório Oficial
+
+https://github.com/pedrolmu/mythos-sprint2-extracao-ativos-industriais
