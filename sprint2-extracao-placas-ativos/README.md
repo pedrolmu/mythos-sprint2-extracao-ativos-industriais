@@ -187,6 +187,3 @@ A Sprint 1 concentrou-se na validação do OCR e da extração preliminar.
 
 A Sprint 2 evoluiu para uma arquitetura modular contendo banco de dados, dicionário de TAGs, cadastro de TAGs customizadas e pipeline completo de processamento.
 
-Repositório Oficial
-
-https://github.com/pedrolmu/mythos-sprint2-extracao-ativos-industriais
