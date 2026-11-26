@@ -9,6 +9,8 @@
 - Murilo Benhossi — RM 562358
 - Jonas Alaf — RM 566479
 
+  [GitHub](https://github.com/pedrolmu/mythos-sprint2-extracao-ativos-industriais)
+
 Este pacote lê placas de motores com PaddleOCR e extrai fabricante, modelo, potência, rotação, tensão, corrente e frequência. A melhoria desta Sprint combina rótulos próximos no texto e a posição dos valores em tabelas da placa. O arquivo `VC_S4_analise.py` conserva a versão anterior para comparação; `VC_S4_melhorada.py` executa o refinamento.
 
 ## Resultado que conseguimos reproduzir
