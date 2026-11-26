@@ -1,0 +1,1262 @@
+[
+  {
+    "imagem": "placa_01.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_01.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_01.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": "3.5",
+      "kw": "2.6",
+      "rpm": "1440",
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_02.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "baldor-reliance",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": "208",
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_02.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "baldor-reliance",
+      "modelo": "M3538",
+      "hp": "0.5",
+      "kw": null,
+      "rpm": "1725",
+      "tensao": "208",
+      "corrente": "2/1",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_02.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "baldor-reliance",
+      "modelo": "M3538",
+      "hp": "0.5",
+      "kw": null,
+      "rpm": "1725",
+      "tensao": "230/460",
+      "corrente": "2/1",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_03.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_03.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_03.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_04.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": "8J",
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": "230/460",
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_04.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "8J",
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": "230/460",
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_04.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "yaskawa",
+      "modelo": "8J 215THTL7726ET-R130 L FRAME 215TC",
+      "hp": "10",
+      "kw": null,
+      "rpm": "1774",
+      "tensao": "230/460",
+      "corrente": "13.5",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_05.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "siemens",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": "120/240",
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_05.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "siemens",
+      "modelo": null,
+      "hp": "200",
+      "kw": null,
+      "rpm": "550",
+      "tensao": "120/240",
+      "corrente": "48.4",
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_05.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "siemens",
+      "modelo": null,
+      "hp": "200",
+      "kw": null,
+      "rpm": "550",
+      "tensao": "120/240",
+      "corrente": "48.4",
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_06.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "abb",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_06.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "abb",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_06.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "abb",
+      "modelo": null,
+      "hp": "25",
+      "kw": "18.5",
+      "rpm": "2945",
+      "tensao": "415",
+      "corrente": "31.1",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_07.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "hoyer",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": "400/690",
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_07.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "hoyer",
+      "modelo": "HMC2-160L-4",
+      "hp": null,
+      "kw": "15",
+      "rpm": "1460",
+      "tensao": "400/690",
+      "corrente": "28/16.5",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_07.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "hoyer",
+      "modelo": "HMC2-160L-4",
+      "hp": null,
+      "kw": "15",
+      "rpm": "1460",
+      "tensao": "400/690",
+      "corrente": "28/16.5",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_08.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_08.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_08.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_09.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_09.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_09.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": "0.25",
+      "rpm": "900",
+      "tensao": "380-420/220-240/440-480/250-280",
+      "corrente": "0.9/1.56/0.9/1.56",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_10.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": "00118ES1858-9",
+      "hp": null,
+      "kw": null,
+      "rpm": "1745",
+      "tensao": "115/208-230",
+      "corrente": null,
+      "frequencia": "80"
+    }
+  },
+  {
+    "imagem": "placa_10.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "00118ES1858-9",
+      "hp": null,
+      "kw": null,
+      "rpm": "1745",
+      "tensao": "115/208-230",
+      "corrente": null,
+      "frequencia": "80"
+    }
+  },
+  {
+    "imagem": "placa_10.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "00118ES1858-9",
+      "hp": null,
+      "kw": null,
+      "rpm": "1745",
+      "tensao": "115/208-230",
+      "corrente": null,
+      "frequencia": "80"
+    }
+  },
+  {
+    "imagem": "placa_11.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": "208",
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_11.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": "50",
+      "kw": null,
+      "rpm": "1765",
+      "tensao": "208",
+      "corrente": "122/61",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_11.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "boilermaker",
+      "modelo": null,
+      "hp": "50",
+      "kw": null,
+      "rpm": "1765",
+      "tensao": "208",
+      "corrente": "122/61",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_12.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_12.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_12.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": "230/400",
+      "corrente": null,
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_13.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": "EPT0754",
+      "hp": null,
+      "kw": null,
+      "rpm": "1780",
+      "tensao": "208-230/460",
+      "corrente": null,
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_13.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "EPT0754",
+      "hp": "75",
+      "kw": null,
+      "rpm": "1780",
+      "tensao": "208-230/460",
+      "corrente": "180-166/83",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_13.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "motors-and-drives-international",
+      "modelo": "EPT0754",
+      "hp": "75",
+      "kw": null,
+      "rpm": "1780",
+      "tensao": "208-230/460",
+      "corrente": "180-166/83",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_14.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "emerson",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_14.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "emerson",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_14.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "emerson",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_15.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_15.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "ME90L-4",
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_15.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "busck",
+      "modelo": "ME90L-4",
+      "hp": null,
+      "kw": "1.5",
+      "rpm": "1425",
+      "tensao": "230/400/440-480",
+      "corrente": "6.32/3.65/3.65",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_16.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_16.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": "112",
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_16.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": "112",
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_17.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_17.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "1LA0264SE41",
+      "hp": "30",
+      "kw": null,
+      "rpm": "1765",
+      "tensao": "460",
+      "corrente": "35",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_17.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "RGZESD",
+      "hp": "30",
+      "kw": null,
+      "rpm": "1765",
+      "tensao": "460",
+      "corrente": "35",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_18.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": "3.07/1.78",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_18.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": "3.07/1.78",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_18.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "seva",
+      "modelo": null,
+      "hp": null,
+      "kw": "0.75",
+      "rpm": null,
+      "tensao": null,
+      "corrente": "3.07/1.78",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_19.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "abb",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_19.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "abb",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_19.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "abb",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_20.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_20.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_20.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "yes-enterprises",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_21.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_21.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_21.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": "8",
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_22.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_22.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_22.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "nerimotori",
+      "modelo": null,
+      "hp": "1",
+      "kw": "0.75",
+      "rpm": "2820",
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_23.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "hyundai",
+      "modelo": null,
+      "hp": "150",
+      "kw": null,
+      "rpm": "985",
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_23.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "hyundai",
+      "modelo": "HLS447SR0608",
+      "hp": "150",
+      "kw": null,
+      "rpm": "985",
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_23.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "hyundai",
+      "modelo": "HLS447SR0608",
+      "hp": "150",
+      "kw": null,
+      "rpm": "1185",
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_24.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": "3",
+      "rpm": "1765",
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_24.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": "3",
+      "rpm": "1765",
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_24.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": "3",
+      "kw": "2.2",
+      "rpm": "1765",
+      "tensao": null,
+      "corrente": null,
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_25.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": "30",
+      "kw": null,
+      "rpm": "1765",
+      "tensao": "460",
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_25.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "1LA0264SE41",
+      "hp": "30",
+      "kw": null,
+      "rpm": "1765",
+      "tensao": "460",
+      "corrente": "35",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_25.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "RGZESD",
+      "hp": "30",
+      "kw": null,
+      "rpm": "1765",
+      "tensao": "460",
+      "corrente": "35",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_26.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_26.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": "0.75",
+      "rpm": null,
+      "tensao": null,
+      "corrente": "861",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_26.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": "0.75",
+      "rpm": "425",
+      "tensao": null,
+      "corrente": "861",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_27.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_27.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_27.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "fuxing",
+      "modelo": "YE3-160L-4",
+      "hp": null,
+      "kw": "15",
+      "rpm": "1460",
+      "tensao": "380/660",
+      "corrente": "30.5/17.5",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_28.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "marathon",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_28.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "marathon",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_28.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "marathon",
+      "modelo": null,
+      "hp": null,
+      "kw": "90",
+      "rpm": "1480",
+      "tensao": "400/415/690/460",
+      "corrente": "159/155/91.9/158",
+      "frequencia": "50"
+    }
+  },
+  {
+    "imagem": "placa_29.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": null,
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": "208-230/460",
+      "corrente": null,
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_29.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": null,
+      "modelo": "TB0014DFA",
+      "hp": "1720",
+      "kw": null,
+      "rpm": null,
+      "tensao": "208-230/460",
+      "corrente": null,
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_29.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "tatung",
+      "modelo": "TB0014DFA",
+      "hp": "1720",
+      "kw": null,
+      "rpm": null,
+      "tensao": "208-230/460",
+      "corrente": null,
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_30.jpg",
+    "versao": "original",
+    "campos": {
+      "fabricante": "emerson",
+      "modelo": null,
+      "hp": null,
+      "kw": null,
+      "rpm": null,
+      "tensao": null,
+      "corrente": "30",
+      "frequencia": null
+    }
+  },
+  {
+    "imagem": "placa_30.jpg",
+    "versao": "associado",
+    "campos": {
+      "fabricante": "emerson",
+      "modelo": "51",
+      "hp": null,
+      "kw": null,
+      "rpm": "1740",
+      "tensao": null,
+      "corrente": "30",
+      "frequencia": "60"
+    }
+  },
+  {
+    "imagem": "placa_30.jpg",
+    "versao": "refinado",
+    "campos": {
+      "fabricante": "emerson",
+      "modelo": "51",
+      "hp": null,
+      "kw": null,
+      "rpm": "1740",
+      "tensao": null,
+      "corrente": "30",
+      "frequencia": "60"
+    }
+  }
+]

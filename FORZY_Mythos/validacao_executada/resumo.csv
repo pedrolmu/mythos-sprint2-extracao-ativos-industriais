@@ -1,0 +1,3 @@
+versao,avaliados_historico,acertos_historico,acuracia_historica_pct,avaliados_estrito,acertos_estrito,acuracia_estrita_pct,incorretos,omitidos,preenchidos_sem_referencia,referencias_nao_normalizaveis,imagens,tempo_extra_mediano_s,erros_execucao,leituras_vazias_sem_excecao,latencia_media_s_sem_excecao,latencia_mediana_s_sem_excecao,latencia_p95_s_sem_excecao
+original,181,137,75.69060773480662,173,25,14.45086705202312,12,136,0,0,30,0.0,0,0,6.117427802766724,6.07779385449976,10.368934483700102
+associado,181,137,75.69060773480662,173,56,32.369942196531795,21,96,0,0,30,0.00021902099979342893,0,0,6.117765431966776,6.079694125499373,10.3692031714997

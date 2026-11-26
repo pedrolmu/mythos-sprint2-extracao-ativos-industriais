@@ -1,0 +1,17 @@
+versao,campo,avaliados_historico,acertos_historico,acuracia_historica_pct,avaliados_estrito,acertos_estrito,acuracia_estrita_pct,incorretos,omitidos,preenchidos_sem_referencia,referencias_nao_normalizaveis
+original,fabricante,30,16,53.333333333333336,22,9,40.90909090909091,0,13,0,0
+original,modelo,23,11,47.82608695652174,23,1,4.3478260869565215,2,20,0,0
+original,hp,16,14,87.5,16,2,12.5,0,14,0,0
+original,kw,14,10,71.42857142857143,14,0,0.0,1,13,0,0
+original,rpm,24,22,91.66666666666666,24,4,16.666666666666668,1,19,0,0
+original,tensao,25,21,84.0,25,5,20.0,4,16,0,0
+original,corrente,24,20,83.33333333333334,24,0,0.0,2,22,0,0
+original,frequencia,25,23,92.0,25,4,16.0,2,19,0,0
+associado,fabricante,30,16,53.333333333333336,22,9,40.90909090909091,0,13,0,0
+associado,modelo,23,11,47.82608695652174,23,4,17.391304347826086,7,12,0,0
+associado,hp,16,14,87.5,16,7,43.75,2,7,0,0
+associado,kw,14,10,71.42857142857143,14,2,14.285714285714286,1,11,0,0
+associado,rpm,24,22,91.66666666666666,24,9,37.5,2,13,0,0
+associado,tensao,25,21,84.0,25,6,24.0,4,15,0,0
+associado,corrente,24,20,83.33333333333334,24,7,29.166666666666668,3,14,0,0
+associado,frequencia,25,23,92.0,25,12,48.0,2,11,0,0

@@ -1,0 +1,4 @@
+versao,avaliados,corretos,incorretos,omitidos,acuracia_pct
+original,173,25,12,136,14.45
+associado,173,56,21,96,32.37
+refinado,173,104,24,45,60.12

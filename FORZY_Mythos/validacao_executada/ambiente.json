@@ -1,0 +1,33 @@
+{
+  "origem_imagens": "dataset_reconstruido",
+  "dataset": "sergiudanstan/motor-nameplate",
+  "revisao_dataset": "20a1b566f60dc9ccb69d20a513e067f0b30a41a7",
+  "referencia": "VC_S3.ipynb, célula 31, precisão da tabela exibida",
+  "python": "3.13.2",
+  "plataforma": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "pacotes": {
+    "paddlepaddle": "3.2.2",
+    "paddleocr": "3.2.0",
+    "paddlex": "3.2.1",
+    "pandas": "2.3.3",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "huggingface-hub": "1.33.0",
+    "matplotlib": "3.11.2"
+  },
+  "opencv": "4.10.0",
+  "pesos": {
+    "PP-OCRv5_server_det": {
+      "revisao": "ca867c897ecbca8873081573a802ad70d499cb94",
+      "sha256": "183146fe9d9910352f68482f623bcbbb9fa7b9e8fa1463b9ad288cef00524d2d"
+    },
+    "en_PP-OCRv5_mobile_rec": {
+      "revisao": "267c36e24c331595590fe7bd72bde2436fd286f2",
+      "sha256": "3ec8a97ed6cefe8568d3e2ee90bb193299b566a7661aa4fd52d224b96b59f66b"
+    }
+  },
+  "dispositivo": "cpu",
+  "cpu_threads": 4,
+  "enable_mkldnn": false,
+  "benchmark": "Uma leitura de OCR direto por placa, com duas saídas de pós-processamento."
+}
